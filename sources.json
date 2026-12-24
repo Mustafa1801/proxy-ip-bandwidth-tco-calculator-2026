@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "capture_date_local": "2026-12-24",
+    "capture_timezone": "Asia/Shanghai",
+    "capture_method_summary": "Official public pricing pages. Bright Data, Oxylabs, and Decodo were fetched by direct anonymous HTTP GET. Webshare direct HTTPS timed out in this environment; the four listed Webshare pages were retrieved with Firecrawl scrape (no-cache) and reported success=true.",
+    "pricing_scope": "Published list prices and plan rules only; no independent success-rate, latency, pool-quality, or block-rate benchmarks were run.",
+    "currency": "USD",
+    "billing_unit": "Monthly list price unless a different period is stated.",
+    "global_unknowns": [
+      "Tax treatment is not identical across providers and is not a tax determination.",
+      "Location availability, target-site compatibility, fairness enforcement, checkout eligibility, and final contract terms must be confirmed on each official page or quote.",
+      "Performance differences are unknown because no live proxy benchmark was run."
+    ]
+  },
+  "sources": [
+    {
+      "provider": "Webshare",
+      "product": "Pricing overview",
+      "page_title": "Proxy Pricing - Datacenter, ISP & Rotating Residential Plans Compared",
+      "source_url": "https://www.webshare.io/pricing",
+      "captured_at_utc": "2026-12-24T03:37:17.624637+00:00",
+      "retrieval_method": "Firecrawl scrape, markdown, no-cache",
+      "retrieval_success": true,
+      "http_status": "unknown",
+      "snapshot_sha256": "6fe2e4dd8cb4a100da57e2b199772f97e6b254c4d67508c937c8b080a428ddaa",
+      "snapshot_bytes": 24710,
+      "facts": [
+        "The FAQ states that Proxy Server and Static Residential (ISP) plans include 250 GB of bandwidth, with unlimited-bandwidth options subject to fair-use rules.",
+        "The free plan includes 10 shared proxies and 1 GB per month; paid Proxy Server plans start at $2.99/month for 100 shared proxies.",
+        "The page describes rotating residential pricing from $3.50/GB down to $1.40/GB at the largest displayed band."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "The exact 250 GB mapping to a particular 100-IP checkout configuration is not stated."
+      ]
+    },
+    {
+      "provider": "Webshare",
+      "product": "Rotating residential bandwidth",
+      "page_title": "Webshare Rotating Residential Proxies",
+      "source_url": "https://www.webshare.io/residential-proxy",
+      "captured_at_utc": "2026-12-24T03:37:32.569667+00:00",
+      "retrieval_method": "Firecrawl scrape, markdown, no-cache",
+      "retrieval_success": true,
+      "http_status": "unknown",
+      "snapshot_sha256": "fa00ea29723d6bbb99c4b0b2867ba62cef76b78d057cc5d5f091b72c82189c39",
+      "snapshot_bytes": 24967,
+      "facts": [
+        "10 GB displays $27.50/month ($2.75/GB).",
+        "100 GB displays $225.00/month ($2.25/GB).",
+        "3,000 GB displays $4,200.00/month ($1.40/GB).",
+        "The plan table supports monthly selection and caller chooses the GB band."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Webshare",
+      "product": "Dedicated datacenter IPs",
+      "page_title": "Dedicated Proxy Servers",
+      "source_url": "https://www.webshare.io/dedicated-datacenter-proxy",
+      "captured_at_utc": "2026-12-24T03:37:34.069356+00:00",
+      "retrieval_method": "Firecrawl scrape, markdown, no-cache",
+      "retrieval_success": true,
+      "http_status": "unknown",
+      "snapshot_sha256": "27532e3a116873561b8e35f612f214bfd7e3fdee63e3deb2ad1887806914b7d9",
+      "snapshot_bytes": 21176,
+      "facts": [
+        "100 dedicated datacenter proxies display $119.00/month after a reduction from $140.00, equal to $1.19/IP.",
+        "The bandwidth selector displays a range starting at 250 GB.",
+        "The page compares dedicated IPs with shared datacenter proxies at $2.99/month for 100 shared proxies."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "The exact included-bandwidth total at the 100-IP tier is unknown because the page displays a selectable range."
+      ]
+    },
+    {
+      "provider": "Webshare",
+      "product": "Dedicated static residential / ISP IPs",
+      "page_title": "Dedicated Static Residential Proxies",
+      "source_url": "https://www.webshare.io/dedicated-static-residential-proxy",
+      "captured_at_utc": "2026-12-24T03:37:35.827435+00:00",
+      "retrieval_method": "Firecrawl scrape, markdown, no-cache",
+      "retrieval_success": true,
+      "http_status": "unknown",
+      "snapshot_sha256": "6152a0b6a89d5c2b38236189a2d9838be6b2cbe6a39cadb868a3ab13043d5b07",
+      "snapshot_bytes": 20961,
+      "facts": [
+        "100 dedicated static residential (ISP) proxies display $178.50/month after a reduction from $210.00, equal to $1.785/IP.",
+        "The bandwidth selector displays a range starting at 250 GB.",
+        "The page identifies the product as static residential proxies, which the calculator labels ISP to match its comparison category."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "The exact included-bandwidth total at the 100-IP tier is unknown because the page displays a selectable range."
+      ]
+    },
+    {
+      "provider": "Bright Data",
+      "product": "Residential proxies",
+      "source_url": "https://brightdata.com/pricing/proxy-network/residential-proxies",
+      "captured_at_utc": "2026-12-24T03:38:11.313783+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "65ae431a0e7a2461f295fad4e3cd2a0bfd6070951752375ab8f988d4a733278a",
+      "snapshot_bytes": 300915,
+      "facts": [
+        "The page displays 50% off residential proxies for 3 months using the monthly pay-as-you-go option.",
+        "The displayed promotional rate is $4/GB against an $8/GB base rate, implying $40 for 10 GB and $400 for 100 GB while the displayed rate applies.",
+        "The page states 400M+ global residential IPs.",
+        "The page offers pay-as-you-go without monthly commitment."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "Eligibility and the exact price after the 3-month displayed-rate period are not published as a final checkout quote.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Bright Data",
+      "product": "Dedicated datacenter IPs",
+      "source_url": "https://brightdata.com/pricing/proxy-network/datacenter-proxies",
+      "captured_at_utc": "2026-12-24T03:38:11.316645+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "807ffe0401b280d2acfa634c0011e7e52792f162c2e3ce388d7d6e9a2a0ae494",
+      "snapshot_bytes": 290440,
+      "facts": [
+        "The dedicated 100-IP plan displays $1.70/IP and $170 billed monthly.",
+        "The FAQ states every IP includes a 100 GB fair-use allowance per month on the unlimited datacenter product, so 100 IPs map to 10,000 GB.",
+        "A 100-IP shared-plan card also displays $1/IP and $100 billed monthly; shared and dedicated plans are separate products."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "Fair-use enforcement and target restrictions are not specified numerically.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Bright Data",
+      "product": "Dedicated ISP IPs",
+      "source_url": "https://brightdata.com/pricing/proxy-network/isp-proxies",
+      "captured_at_utc": "2026-12-24T03:38:11.438804+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "f7c8348e3f8cc183d76e097ff0d97a9abb9deaba7c24a2f0d3689de6731a270e",
+      "snapshot_bytes": 319955,
+      "facts": [
+        "The dedicated 100-IP plan displays $2.75/IP and $275 billed monthly.",
+        "The FAQ states every IP includes a 100 GB fair-use allowance per month on the unlimited ISP product, so 100 IPs map to 10,000 GB.",
+        "A 100-IP shared-plan card also displays $1.45/IP and $145 billed monthly; shared and dedicated plans are separate products."
+      ],
+      "unknowns": [
+        "Tax treatment is not stated on the captured page.",
+        "Fair-use enforcement and target restrictions are not specified numerically.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Oxylabs",
+      "product": "Residential proxy credits",
+      "source_url": "https://oxylabs.io/pricing/residential-proxy-pool",
+      "captured_at_utc": "2026-12-24T03:38:10.834802+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "38d8eda5186875f8400d2fb0eecb2477cafe20bcac19ee392e0231fe96c4fae0",
+      "snapshot_bytes": 307721,
+      "facts": [
+        "Published bands display $5/GB up to 3 GB, $4/GB up to 25 GB, $3.50/GB up to 142 GB, and $2/GB at the large-volume tier shown as 1.25K+ GB.",
+        "Monthly credit plans display Starter $15/month, Basic $100/month, Flexible $500/month, and enterprise pricing on request.",
+        "The calculator derives $40 usage value for 10 GB on the Basic level and $350 usage value for 100 GB on the Flexible level, with those monthly plan floors.",
+        "The page states VAT may apply."
+      ],
+      "unknowns": [
+        "The final checkout invoice for a partial quantity within a credit band is unknown.",
+        "The exact minimum plan needed above 142 GB is not shown in the captured pricing table.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Oxylabs",
+      "product": "Dedicated datacenter IPs",
+      "source_url": "https://oxylabs.io/pricing/datacenter-proxies",
+      "captured_at_utc": "2026-12-24T03:38:10.822268+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "7d3c7dc938d85ef1084cb927edbe45791b8000a98671284f69dcc9225f41f889",
+      "snapshot_bytes": 345399,
+      "facts": [
+        "Dedicated datacenter pricing displays $1.45/IP up to 344 IPs; 100 dedicated IPs therefore model to $145/month.",
+        "Non-dedicated datacenter pricing displays $0.90/IP up to 111 IPs; 100 non-dedicated IPs therefore model to $90/month.",
+        "The page displays monthly plans of $15, $100, and $500, and states VAT may apply."
+      ],
+      "unknowns": [
+        "Whether the displayed per-IP rate is the final invoice for every location and configuration is unknown.",
+        "Tax amount is not calculated on the page.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Oxylabs",
+      "product": "Dedicated ISP IPs",
+      "source_url": "https://oxylabs.io/pricing/isp-proxies",
+      "captured_at_utc": "2026-12-24T03:38:10.826192+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "b66b5e2d516cad5666520588ce20079a70346f7b1a2fcd70744f12f5f98b84ed",
+      "snapshot_bytes": 339531,
+      "facts": [
+        "Dedicated ISP pricing displays $2.60/IP up to 192 IPs; 100 dedicated IPs therefore model to $260/month.",
+        "Standard ISP pricing displays $1.20/IP up to 416 IPs; 100 standard ISP IPs therefore model to $120/month.",
+        "The page states VAT may apply."
+      ],
+      "unknowns": [
+        "Whether the displayed per-IP rate is the final invoice for every location and configuration is unknown.",
+        "Tax amount is not calculated on the page.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Decodo",
+      "product": "Residential proxies",
+      "source_url": "https://decodo.com/proxies/residential-proxies/pricing",
+      "captured_at_utc": "2026-12-24T03:38:12.492355+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "29f1e60bc9c028a0d8f5f6c506027fc4b348eb314293fe7eabb2cd63e94ccbb6",
+      "snapshot_bytes": 733754,
+      "facts": [
+        "10 GB displays $3.50/GB and total $35 plus VAT billed monthly.",
+        "100 GB displays $2.75/GB and total $275 plus VAT billed monthly.",
+        "Pay-as-you-go displays $4/GB plus VAT.",
+        "The page describes a 3-day trial with 100 MB; without cancellation, the selected plan activates after the trial."
+      ],
+      "unknowns": [
+        "The applicable VAT rate is not shown.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Decodo",
+      "product": "Dedicated datacenter IPs",
+      "source_url": "https://decodo.com/proxies/datacenter-proxies/pricing",
+      "captured_at_utc": "2026-12-24T03:38:12.570310+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "2b6e0746acf587eea5384ae5d6e13b91b464fcd61cbe3112619fc48d8055fbc6",
+      "snapshot_bytes": 805554,
+      "facts": [
+        "The dedicated 100-IP plan displays $1.45/IP and total $145 plus VAT billed monthly.",
+        "The shared 100-IP plan displays $0.035/IP and total $3.50 plus VAT billed monthly.",
+        "Dedicated and shared plans are listed as separate products."
+      ],
+      "unknowns": [
+        "The applicable VAT rate is not shown.",
+        "Included bandwidth at the 100-IP tier is not stated on the captured pricing section.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    },
+    {
+      "provider": "Decodo",
+      "product": "Dedicated ISP IPs",
+      "source_url": "https://decodo.com/proxies/isp-proxies/pricing",
+      "captured_at_utc": "2026-12-24T03:38:12.452561+00:00",
+      "retrieval_method": "Python urllib anonymous HTTP GET",
+      "retrieval_success": true,
+      "http_status": 200,
+      "snapshot_sha256": "aa27583a0fa9a9916b8179363a25efa2a7b4e01d0af0f63055bfe768d40f8046",
+      "snapshot_bytes": 818542,
+      "facts": [
+        "The dedicated 100-IP plan displays $2.60/IP and total $260 plus VAT billed monthly.",
+        "The shared 100-IP plan displays $0.35/IP and total $35 plus VAT billed monthly.",
+        "Dedicated and shared plans are listed as separate products."
+      ],
+      "unknowns": [
+        "The applicable VAT rate is not shown.",
+        "Included bandwidth at the 100-IP tier is not stated on the captured pricing section.",
+        "Actual success rate and latency were not benchmarked."
+      ]
+    }
+  ]
+}
